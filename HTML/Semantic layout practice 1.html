@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Layout</title>
+    <style>
+        header{
+            background-color: rgb(216, 105, 105);
+            text-align: center;
+        }
+        nav a{
+            margin: 10px;
+        }
+        .hero .about .services{
+            background-color: rgb(85, 68, 68);
+        }
+        .services div h1{
+            text-align: center;
+            color: blueviolet;
+        }
+        .services div{
+            border: 3px solid black;
+        }
+        .hero h1, .hero p{
+            color:darkgoldenrod;
+        }
+        footer{
+            background-color: rgb(216, 105, 105);
+        }
+        footer h2, footer nav{
+            /* display: inline; */
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Company Website</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <aside>
+        <h2>Quick Links</h2>
+        <ul>
+            <li>Privacy Policy</li>
+            <li>Terms and Conditions</li>
+            <li>Cookies policy</li>
+        </ul>
+    </aside>
+    <main>
+        <section class="hero">
+            <h1>Welcome to Our Company</h1>
+            <p>This is our company introduction section</p>
+        </section>
+        <section class="about">
+            <h1>About us</h1>
+            <p>We provide professional web development services.</p>
+            <img src="https://techronax.com/" alt="company link">
+        </section>
+        <section class="services">
+            <div>
+            <h1>Our Services</h1>
+            <h3>What We Offer</h3>
+            <ul>
+                <li>Web development</li>
+                <li>SEO</li>
+                <li>Graphics Design</li>
+                <li>Digital Marketing</li>
+            </ul>
+        </div>
+        </section>
+    </main>
+    <footer>
+        <h2>MY Company Website</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">services</a>            
+        </nav>
+        <div class="copyright">
+            <p>Copyright 2026.All rights reserved</p>
+        </div>
+    </footer>
+</body>
+</html>
